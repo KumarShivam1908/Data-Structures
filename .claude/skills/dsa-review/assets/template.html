@@ -1,0 +1,98 @@
+<!-- Body only: render_pdf.py adds the head, the styles and the page numbers.
+     Replace every «...». Delete sections that don't apply, and delete these comments.
+     Escape < as &lt; in normal text. Inside code-block either form works. -->
+
+<header>
+  <h1>«Problem Title»</h1>
+  <p class="meta">«LeetCode 128 · Medium · Pattern: Hash Set»</p>
+</header>
+
+<!-- Only these three boxes: the user doesn't want a correct/wrong box. Say that in the sentence below them.
+     class for each box: good, warn, bad, or nothing -->
+<div class="verdict">
+  <div class="«warn»"><span>Your TC</span><b>«O(n log n)»</b></div>
+  <div><span>Your SC</span><b>«O(log n)»</b></div>
+  <div class="«good»"><span>Optimal</span><b>«O(n) time, O(n) space»</b></div>
+</div>
+<p>«Two or three sentences: does it work (say this first), the biggest thing to fix, the one idea to remember.»</p>
+
+<h2>The question</h2>
+<p>«The problem in your own words, two or three sentences.»</p>
+<!-- One small example: input, output, why. -->
+<p>«Example»</p>
+
+<h2>What the constraints tell you</h2>
+<table>
+  <tr><th>Constraint</th><th>What it means for your solution</th></tr>
+  <tr><td><code>«0 ≤ n ≤ 10^5»</code></td><td>«O(n²) is 10^10 steps, so TLE. Aim for O(n log n) or better. n can be 0, so handle empty input.»</td></tr>
+</table>
+<!-- If the user did not give the constraints, say here where they came from. -->
+
+<h2>Your solution</h2>
+<code-file src="user.cpp"></code-file>
+<p>«What the approach is, and what it does well.»</p>
+<div class="cx">
+  <div><b>TC «O(...)»</b><p>«Derivation from the code»</p></div>
+  <div><b>SC «O(...)»</b><p>«Derivation from the code»</p></div>
+</div>
+
+<h3>What to improve</h3>
+<!-- One block per issue, most serious first. Tags: bad = wrong answer / TLE / overflow, warn = weak, note = style. -->
+<div class="issue">
+  <p><span class="tag bad">Wrong answer</span> <b>«Line 6: short name of the problem»</b></p>
+  <p>«What goes wrong, on which input, and why.»</p>
+  <div class="pair">
+    <div><small>Before</small><code-block lang="cpp">«...»</code-block></div>
+    <div><small>After</small><code-block lang="cpp">«...»</code-block></div>
+  </div>
+</div>
+<div class="callout"><b>The step you missed.</b> «The idea that leads from this approach to the next one.»</div>
+
+<h2>Brute force <small>say it, don't code it</small></h2>
+<blockquote>«"..." in two to four sentences, as spoken to an interviewer, with TC, SC and why it is or isn't enough.»</blockquote>
+
+<h2>Better</h2>
+<p>«Intuition»</p>
+<code-file src="better.cpp"></code-file>
+<div class="cx">
+  <div><b>TC «O(...)»</b><p>«Derivation»</p></div>
+  <div><b>SC «O(...)»</b><p>«Derivation»</p></div>
+</div>
+
+<h2>Optimal</h2>
+<p>«Intuition: why it works, not just what it does»</p>
+<code-file src="optimal.cpp"></code-file>
+<div class="cx">
+  <div><b>TC «O(...)»</b><p>«Derivation»</p></div>
+  <div><b>SC «O(...)»</b><p>«Derivation»</p></div>
+</div>
+<h3>Dry run</h3>
+<table>
+  <tr><th>Step</th><th>«State»</th><th>«What happens»</th></tr>
+  <tr><td>1</td><td>«...»</td><td>«...»</td></tr>
+</table>
+
+<h2>Side by side</h2>
+<!-- "Measured" is the time from your own run at max n. Drop the column if nothing was run. -->
+<table>
+  <tr><th>Approach</th><th>TC</th><th>SC</th><th>Steps at max n</th><th>Measured</th><th>Verdict</th></tr>
+  <tr><td>Brute force</td><td>«O(n²)»</td><td>«O(1)»</td><td>«10^10»</td><td>«not timed»</td><td class="bad">«TLE»</td></tr>
+  <tr><td>Yours</td><td>«...»</td><td>«...»</td><td>«...»</td><td>«...»</td><td class="warn">«...»</td></tr>
+  <tr><td>Optimal</td><td>«...»</td><td>«...»</td><td>«...»</td><td>«...»</td><td class="good">«Passes»</td></tr>
+</table>
+
+<h2>Edge cases</h2>
+<!-- class on the "Yours" cell: good if it matched, bad if it didn't -->
+<table>
+  <tr><th>Case</th><th>Input</th><th>Expected</th><th>Yours</th><th>Why it is tricky, and the code for it</th></tr>
+  <tr><td>«Empty»</td><td><code>«[]»</code></td><td>«0»</td><td class="bad">«1»</td><td>«Why»<code-block lang="cpp">«if (nums.empty()) return 0;  // nothing to count»</code-block></td></tr>
+</table>
+<p class="meta">«How it was tested: for example, "Also compared with the brute force on 5,000 random inputs."»</p>
+
+<h2>Revise in a minute</h2>
+<ul>
+  <li><b>Spot it:</b> «the words or constraints that point to this pattern»</li>
+  <li><b>Key idea:</b> «one sentence»</li>
+  <li><b>Don't forget:</b> «the edge case most likely to catch them again»</li>
+  <li><b>Try next:</b> «two or three related problems»</li>
+</ul>
