@@ -18,7 +18,7 @@ If the solution is missing, ask for it and stop, because showing the optimal fir
 
 ## Workflow
 
-Work in a temporary folder (the scratchpad if there is one). Only the PDF goes in the user's folder.
+Work in a temporary folder (the scratchpad if there is one). Only the PDF and the README row (step 5) go in the user's folder.
 
 ### 1. Save the code files
 
@@ -65,7 +65,28 @@ Leave out the number if the problem has none. If that PDF already exists, it is 
 
 Open the PDF with the Read tool and look at every page for cut-off code, a heading stranded at the bottom of a page, or an overflowing table. Check that every "Line N" in the improvements matches the numbered listing. Fix and render again if needed.
 
-### 5. Reply
+### 5. Add it to the revision README
+
+`README.md` in the user's folder is their revision sheet: every problem they have done, grouped by pattern. Create it if it is missing. Keep it to revision only, with no setup or usage notes.
+
+```
+## <Pattern>
+
+**Spot it:** <words or constraints that point to this pattern>
+
+| Problem | Key idea | Don't forget | My attempt | Optimal | Notes |
+|---|---|---|---|---|---|
+| <Title> (LC <number>) | <one line> | <one line> | <approach>: <TC> time, <SC> space | <TC> time, <SC> space | [PDF](Reviews/<file, spaces as %20>) |
+```
+
+- Group by the pattern of the **optimal** solution, and use the same name in the PDF. Reuse an existing heading when one fits, and use standard names (Two Pointers, Sliding Window, Prefix Sum, Binary Search, Monotonic Stack...), because the mapping only helps if similar problems land together.
+- Keep each cell to one short line. If their attempt was wrong, say so in "My attempt" ("Sorting, failed on duplicates").
+- For a repeat attempt, update the existing row and link the new PDF instead of adding a second row.
+- If a new problem shows another way to recognise the pattern, add it to "Spot it".
+
+Commit or push only when the user asks.
+
+### 6. Reply
 
 Keep the chat reply short: whether their solution passes, the biggest improvement, their TC/SC against the optimal, and a link to the PDF. The detail is in the PDF.
 
