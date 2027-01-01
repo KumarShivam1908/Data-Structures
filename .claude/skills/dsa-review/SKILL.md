@@ -67,21 +67,32 @@ Open the PDF with the Read tool and look at every page for cut-off code, a headi
 
 ### 5. Add it to the revision README
 
-`README.md` in the user's folder is their revision sheet: every problem they have done, grouped by pattern. Create it if it is missing. Keep it to revision only, with no setup or usage notes.
+`README.md` in the user's folder is their revision sheet: a table of every problem they have done, then revision notes grouped by pattern. Each review adds one row to both. Create it if it is missing. Keep it to revision only, with no setup or usage notes.
 
 ```
+# DSA Revision
+
+## Problems
+
+| # | Problem | Pattern | Solution |
+|---|---|---|---|
+| <next number> | [<Title>](<problem link>) | [<Pattern>](#<pattern-heading-anchor>) | [PDF](Reviews/<file, spaces as %20>) |
+
+# Patterns
+
 ## <Pattern>
 
 **Spot it:** <words or constraints that point to this pattern>
 
-| Problem | Key idea | Don't forget | My attempt | Optimal | Notes |
-|---|---|---|---|---|---|
-| <Title> (LC <number>) | <one line> | <one line> | <approach>: <TC> time, <SC> space | <TC> time, <SC> space | [PDF](Reviews/<file, spaces as %20>) |
+| Problem | Key idea | Don't forget | My attempt | Optimal |
+|---|---|---|---|---|
+| <Title> | <one line> | <one line> | <approach>: <TC> time, <SC> space | <TC> time, <SC> space |
 ```
 
+- Problem link: use the one the user gave. Otherwise link the same problem on LeetCode, after checking that the page exists. If there is none, write the title without a link; never guess a URL.
 - Group by the pattern of the **optimal** solution, and use the same name in the PDF. Reuse an existing heading when one fits, and use standard names (Two Pointers, Sliding Window, Prefix Sum, Binary Search, Monotonic Stack...), because the mapping only helps if similar problems land together.
 - Keep each cell to one short line. If their attempt was wrong, say so in "My attempt" ("Sorting, failed on duplicates").
-- For a repeat attempt, update the existing row and link the new PDF instead of adding a second row.
+- For a repeat attempt, update the existing rows and link the new PDF instead of adding new ones.
 - If a new problem shows another way to recognise the pattern, add it to "Spot it".
 
 Commit or push only when the user asks.
